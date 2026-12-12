@@ -1,0 +1,110 @@
+# 小狼毫界面配置 —— 「暮色 dusk」皮肤包 v1.0
+# 配色为项目自定的 dusk 调色板（accent #8a6ae6 / canvas #faf8ff / #18161f）
+# 这是完整配置文件，安装脚本会先备份你原有的 weasel.custom.yaml 再覆盖
+# 想单独改某一项：直接编辑本文件，或在同目录新建 weasel.custom.yaml 覆盖同名键
+
+patch:
+  show_notifications: true
+  show_notifications_time: 1200
+
+  style:
+    # 浅色 / 深色各一套，Win10 1809+ 跟随系统自动切换
+    color_scheme: dusk_light
+    color_scheme_dark: dusk_dark
+
+    # 字体：雅黑 UI 打底，思源黑体补冷僻字（两个都得是本机装了的字体）
+    font_face: "Microsoft YaHei UI, Noto Sans SC"
+    label_font_face: "Microsoft YaHei UI"
+    comment_font_face: "Microsoft YaHei UI"
+    font_point: 15
+    label_font_point: 11
+    comment_font_point: 12
+
+    label_format: "%s"
+    inline_preedit: true
+    preedit_type: composition
+    horizontal: true
+    # true = 用原生托盘图标；装吉祥物时安装脚本会改成 false
+    display_tray_icon: true
+    paging_on_scroll: true
+    click_to_capture: false
+    hover_type: semi_hilite
+    candidate_abbreviate_length: 30
+    antialias_mode: default
+
+    # 尺寸：大圆角、窄边框、宽留白
+    layout:
+      baseline: 0
+      linespacing: 2
+      align_type: center
+      max_height: 600
+      max_width: 0
+      min_height: 0
+      min_width: 160
+      border_width: 1
+      margin_x: 14
+      margin_y: 10
+      spacing: 10
+      candidate_spacing: 12
+      hilite_spacing: 6
+      hilite_padding: 6
+      shadow_radius: 0
+      shadow_offset_x: 2
+      shadow_offset_y: 3
+      corner_radius: 12
+      round_corner: 8
+
+  preset_color_schemes/+:
+
+    dusk_light:
+      name: "暮色·浅"
+      author: "dusk"
+      color_format: argb
+      # 底色 = dusk canvas #faf8ff，不写 alpha（半透明会让每次弹窗重绘桌面）
+      back_color: 0xFFFAF8FF
+      candidate_back_color: 0xFFFAF8FF
+      border_color: 0xFFE3DDF5
+      shadow_color: 0x2A2A1E3F
+      # 编码区
+      text_color: 0xFF7A7390
+      hilited_text_color: 0xFF121116
+      hilited_back_color: 0xFFEDE7FF
+      # 普通候选
+      candidate_text_color: 0xFF121116
+      label_color: 0xFFA8A6B2
+      comment_text_color: 0xFF9A93B5
+      # 选中候选：浅紫块 + 深字
+      hilited_candidate_back_color: 0xFFE4DAFF
+      hilited_candidate_border_color: 0xFFE4DAFF
+      hilited_candidate_text_color: 0xFF121116
+      hilited_candidate_label_color: 0xFF5B3FC4
+      hilited_comment_text_color: 0xFF6B5A9E
+      # 点缀
+      hilited_mark_color: 0xFF8A6AE6
+      nextpage_color: 0xFF8A6AE6
+      prevpage_color: 0xFF8A6AE6
+
+    dusk_dark:
+      name: "暮色·深"
+      author: "dusk"
+      color_format: argb
+      # 底色 = dusk layer-1 #201e28，比 canvas 亮一级，浮在深色桌面有层次
+      back_color: 0xFF201E28
+      candidate_back_color: 0xFF201E28
+      border_color: 0xFF32303A
+      shadow_color: 0x66000000
+      text_color: 0xFFB3A1FF
+      hilited_text_color: 0xFFFCF9FF
+      hilited_back_color: 0xFF2C2642
+      candidate_text_color: 0xFFFCF9FF
+      label_color: 0xFF97909D
+      comment_text_color: 0xFF97909D
+      # rgba(138,106,230,.30) 叠 #18161f 预混出来的 #3A2F59
+      hilited_candidate_back_color: 0xFF3A2F59
+      hilited_candidate_border_color: 0xFF3A2F59
+      hilited_candidate_text_color: 0xFFFCF9FF
+      hilited_candidate_label_color: 0xFFC1B0FF
+      hilited_comment_text_color: 0xFFB9B3BF
+      hilited_mark_color: 0xFFA183F4
+      nextpage_color: 0xFFA183F4
+      prevpage_color: 0xFFA183F4

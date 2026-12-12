@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# PowerShell / logs
+*.log
+debug.log
+rotate-log.txt
+
+# Build / temp
+build/
+.tmp/
+tmp/
+_tmp/
+out/
+dist/*.zip
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.user
+*.suo
